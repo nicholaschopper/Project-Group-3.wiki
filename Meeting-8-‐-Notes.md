@@ -17,7 +17,7 @@ Discussions:
 
 Infos:
 * Mat got the FHTW test data and will share it with all.
-* Bangkok team will also extend the timelone to June.
+* Bangkok team will also extend the timeline to 18th of June.
 * There are vacations in both countries ahead. Finding a timeslot for the next meeting is not possible in the next week. We continue working though...
 
 
