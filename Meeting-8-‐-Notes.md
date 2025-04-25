@@ -13,12 +13,12 @@ Decisions:
 
 Discussions:
 * Should we refactor now in the early stage to get more modular? Benjamin will sketch a draft and present next time.
-* How to handl packages and versions for Python? -> requirments.tx5
+* How to handle packages and versions for Python? -> requirments.tx5
 
 Infos:
 * Mat got the FHTW test data and will share it with all.
 * Bangkok team will also extend the timelone to June.
-* There are vacations in both countries ahead. Findin a timeslot for the next meeting is not possible in the next week. We continue working though...
+* There are vacations in both countries ahead. Finding a timeslot for the next meeting is not possible in the next week. We continue working though...
 
 
 Next meeting:
